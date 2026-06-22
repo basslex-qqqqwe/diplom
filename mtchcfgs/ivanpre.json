@@ -1,0 +1,45 @@
+{
+  "team1": {
+    "name": "ivaN",
+    "players": {
+      "76561199415844524": "cap",
+      "76561198946845605": "ivaN2",
+      "76561198151361906": "ivaN3",
+      "76561199101022528": "ivaN4",
+      "76561199044986488": "ivaN5",
+      "76561199241294009": "ivaN6"
+    }
+  },
+  "team2": {
+    "name": "Precision",
+    "players": {
+      "76561199033136154": "gahabool",
+      "76561199066937741": "qzi",
+      "76561199622032320": "deltrix",
+      "76561199171453300": "Tivel",
+      "76561199471563325": "pa1nk1d",
+      "76561198443308216": "dec1dee"
+    }
+  },
+  "num_maps": 5,
+  "maplist": ["de_ancient", "de_mirage", "de_nuke", "de_dust2", "de_anubis"],
+  "map_sides": ["team1_ct", "team2_ct", "team1_ct", "team2_ct", "knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "Precision vs ivaN",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "team1": {
+    "name": "FB team",
+    "players": {
+      "76561198411834051": "Ushkin",
+      "76561199295910376": "Chesyulis",
+      "76561198975606818": "Piven",
+      "76561199050011528": "Seifullaev",
+      "76561198969733875": "Kusnetsov",
+      "76561199109962159": "Mikheev",
+      "76561198982405380": "Dorogokupec"
+    }
+  },
+  "team2": {
+    "name": "Precision",
+    "players": {
+      "76561199033136154": "gahabool",
+      "76561199066937741": "qzi",
+      "76561199622032320": "deltrix",
+      "76561199171453300": "Tivel",
+      "76561199471563325": "pa1nk1d",
+      "76561198443308216": "dec1dee"
+    }
+  },
+  "num_maps": 3,
+  "maplist": ["de_ancient", "de_overpass", "de_nuke"],
+  "map_sides": ["team2_ct", "team1_ct", "knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "Precision vs FB team #1",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

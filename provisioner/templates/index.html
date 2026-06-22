@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CS2 Server Provisioner</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="header-inner">
+          <h1>&#9881; CS2 Server Provisioner</h1>
+          <p class="header-sub">
+            SSH &rarr; SteamCMD &rarr; CS2 &rarr; Metamod &rarr; MatchZy
+          </p>
+        </div>
+      </header>
+
+      <main class="main">
+        <!-- Форма подключения -->
+        <section class="card">
+          <h2 class="card-title">Подключение к серверу</h2>
+          <div class="form-grid">
+            <div class="form-field span-2">
+              <label>Хост / IP</label>
+              <input
+                type="text"
+                id="f-host"
+                placeholder="192.168.1.100"
+                autocomplete="off"
+              />
+            </div>
+            <div class="form-field">
+              <label>SSH порт</label>
+              <input type="number" id="f-port" value="22" />
+            </div>
+            <div class="form-field">
+              <label>Пользователь</label>
+              <input
+                type="text"
+                id="f-user"
+                placeholder="root"
+                autocomplete="off"
+              />
+            </div>
+            <div class="form-field span-2">
+              <label>SSH пароль</label>
+              <input
+                type="password"
+                id="f-pass"
+                placeholder="или оставьте пустым если используется ключ"
+              />
+            </div>
+            <div class="form-field span-2">
+              <label
+                >sudo пароль
+                <span class="hint"
+                  >(если пользователь не root; по умолчанию = SSH паролю)</span
+                ></label
+              >
+              <input
+                type="password"
+                id="f-sudo"
+                placeholder="оставьте пустым если = SSH паролю или пользователь root"
+              />
+            </div>
+            <div class="form-field span-2">
+              <label
+                >Путь к SSH-ключу
+                <span class="hint">(на машине с программой)</span></label
+              >
+              <input
+                type="text"
+                id="f-key"
+                placeholder="/home/user/.ssh/id_rsa"
+              />
+            </div>
+            <div class="form-field span-2">
+              <label>Директория CS2 на сервере</label>
+              <input type="text" id="f-cs2dir" value="~/cs2server" />
+            </div>
+            <div class="form-field span-2">
+              <label>Steam login</label>
+              <input type="text" id="f-steamlogin" value="anonymous" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Шаги установки -->
+        <section class="card">
+          <h2 class="card-title">Установка</h2>
+          <div class="steps-grid">
+            <button class="step-btn" onclick="runStep('steamcmd')">
+              <span class="step-num">1</span>
+              <span class="step-name">SteamCMD</span>
+              <span class="step-desc">Скачать и установить SteamCMD</span>
+            </button>
+            <button class="step-btn" onclick="runStep('cs2')">
+              <span class="step-num">2</span>
+              <span class="step-name">CS2 Server</span>
+              <span class="step-desc">Установить CS2 (~20–40 мин)</span>
+            </button>
+            <button class="step-btn" onclick="runStep('metamod')">
+              <span class="step-num">3</span>
+              <span class="step-name">Metamod</span>
+              <span class="step-desc">Установить Metamod:Source</span>
+            </button>
+            <button class="step-btn" onclick="runStep('matchzy')">
+              <span class="step-num">4</span>
+              <span class="step-name">MatchZy</span>
+              <span class="step-desc">Установить плагин MatchZy</span>
+            </button>
+          </div>
+          <div class="all-btn-row">
+            <button class="btn-all" onclick="runStep('all')">
+              &#9654;&nbsp;Установить всё (1–4)
+            </button>
+            <button class="btn-check" onclick="runStep('check')">
+              &#10003;&nbsp;Проверить установку
+            </button>
+          </div>
+        </section>
+
+        <!-- Лог -->
+        <section class="card">
+          <div class="log-header">
+            <h2 class="card-title">Вывод</h2>
+            <div class="log-controls">
+              <span id="status-badge" class="status-badge status-idle"
+                >Ожидание</span
+              >
+              <button class="btn-clear" onclick="clearLog()">Очистить</button>
+            </div>
+          </div>
+          <pre id="log-output" class="log-output"></pre>
+        </section>
+      </main>
+    </div>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "host": "91.109.152.103",
+  "port": "22",
+  "username": "server",
+  "password": "server",
+  "sudo_pass": "",
+  "key_path": "",
+  "cs2_dir": "~/cs2server",
+  "steam_login": "anonymous",
+  "gslt": "",
+  "screen_name": "cs2",
+  "screen_auto": true
+}

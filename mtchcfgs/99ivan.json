@@ -1,0 +1,46 @@
+{
+  "team1": {
+    "name": "ivaN",
+    "players": {
+      "76561199415844524": "cap",
+      "76561198946845605": "ivaN2",
+      "76561198151361906": "ivaN3",
+      "76561199101022528": "ivaN4",
+      "76561199044986488": "ivaN5",
+      "76561199241294009": "ivaN6"
+    }
+  },
+  "team2": {
+    "name": "99loserate",
+    "players": {
+      "76561199129401969": "демин",
+      "76561199039217759": "семенов",
+      "76561198966979579": "стороженко",
+      "76561199114643910": "прудкой",
+      "76561199104845137": "иванов",
+      "76561199218244920": "поляков",
+      "76561199190165213": "karbaev"
+    }
+  },
+  "num_maps": 3,
+  "maplist": ["de_mirage", "de_anubis", "de_ancient"],
+  "map_sides": ["team2_ct", "team2_ct", "knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "99loserate vs ivaN",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

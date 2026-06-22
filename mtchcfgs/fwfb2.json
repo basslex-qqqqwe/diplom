@@ -1,0 +1,47 @@
+{
+  "team1": {
+    "name": "Firewall",
+    "players": {
+      "76561199208243507": "Шемчук",
+      "76561199530190650": "Чуприк",
+      "76561199426459959": "Трофимов",
+      "76561199571610024": "Ананьев",
+      "76561199214619142": "Богданов",
+      "76561199024909620": "Кулага",
+      "76561198784988650": "Киселёв"
+    }
+  },
+  "team2": {
+    "name": "FB team",
+    "players": {
+      "76561198411834051": "Ushkin",
+      "76561199295910376": "Chesyulis",
+      "76561198975606818": "Piven",
+      "76561199050011528": "Seifullaev",
+      "76561198969733875": "Kusnetsov",
+      "76561199109962159": "Mikheev",
+      "76561198982405380": "Dorogokupec"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["mirage"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "sv2k vs FB team #1",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

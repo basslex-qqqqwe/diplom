@@ -1,0 +1,44 @@
+{
+  "team1": {
+    "name": "Турбо пацаны",
+    "players": {
+      "76561198992299972": "krykov",
+      "76561199276015907": "protasevich",
+      "76561198886461625": "kulikov",
+      "76561199861108054": "timchenko",
+      "76561199091660480": "novoselov"
+    }
+  },
+  "team2": {
+    "name": "Мимимишки",
+    "players": {
+      "76561199635378507": "Капустин",
+      "76561199309229081": "Стукаленко",
+      "76561199062061122": "Гарипов",
+      "76561198784776843": "Концур",
+      "76561198875217812": "Аллаяров",
+      "76561199104845137": "Иванов"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["de_ancient"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "Мимимишки vs ivaN",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

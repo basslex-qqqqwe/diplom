@@ -1,0 +1,44 @@
+{
+  "team1": {
+    "name": "PumpkinWarriors",
+    "players": {
+      "76561199031432738": "Денис",
+      "76561199877742501": "Никол",
+      "76561199074309920": "Антон",
+      "76561199162189691": "Георг",
+      "76561198786693814": "Алекс",
+      "76561198261355619": "Гера"
+    }
+  },
+  "team2": {
+    "name": "FCB Gazmyas",
+    "players": {
+      "76561199170869569": "trapkilla",
+      "76561199106624210": "0.5л/с peek",
+      "76561199061992325": "skra.",
+      "76561199013486565": "wannabe",
+      "76561199099805215": "chlayz"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["de_mirage"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "PumpkinWarriors vs FCB Gazmyas",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

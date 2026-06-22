@@ -1,0 +1,43 @@
+{
+  "team1": {
+    "name": "geneZis",
+    "players": {
+      "76561199054101014": "cap",
+      "76561199197840157": "gen2",
+      "76561199105467259": "gen3",
+      "76561199831494681": "gen4",
+      "76561199655872493": "gen5"
+    }
+  },
+  "team2": {
+    "name": "20km/h peek",
+    "players": {
+      "76561199154987449": "Пикми",
+      "76561199233725981": "SL1K",
+      "76561199061009137": "tr1pp",
+      "76561198367533806": "HarumiBTW",
+      "76561198985093536": "Deeprichastie"
+    }
+  },
+  "num_maps": 3,
+  "maplist": ["de_inferno", "de_mirage", "de_nuke"],
+  "map_sides": ["knife", "team1_ct", "team2_ct"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "PumpkinWarriors vs 20km/h peek",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

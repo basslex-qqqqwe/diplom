@@ -1,0 +1,34 @@
+{
+  "team1": {
+    "name": "рОМАШКА",
+    "players": {
+      "76561199164662617": "doodo"
+    }
+  },
+  "team2": {
+    "name": "ЛЕЩА",
+    "players": {
+      "76561199805209058": "ra1t0"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["de_mirage"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 1,
+  "cvars": {
+    "hostname": "рОМАШКА vs ЛЕЩА #1",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

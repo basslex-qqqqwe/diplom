@@ -1,0 +1,44 @@
+{
+  "team1": {
+    "name": "ivaN",
+    "players": {
+      "76561199415844524": "ivaNcap",
+      "76561198946845605": "ivaN2",
+      "76561198151361906": "ivaN3",
+      "76561199101022528": "ivaN4",
+      "76561199044986488": "ivaN5",
+      "76561199241294009": "ivaN6"
+    }
+  },
+  "team2": {
+    "name": "БАРАНИНА",
+    "players": {
+      "76561199486756465": "Браверман",
+      "76561198972172266": "Мирошниченко",
+      "76561199162080420": "коварик",
+      "76561199211442629": "Пацевин",
+      "76561199125235007": "Дымов"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["de_mirage"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "БАРАНИНА vs ivaN",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "team1": {
+    "name": "PumpkinWarriors",
+    "players": {
+      "76561199031432738": "Денис",
+      "76561199877742501": "Никол",
+      "76561199074309920": "Антон",
+      "76561199162189691": "Георг",
+      "76561198786693814": "Алекс",
+      "76561198261355619": "Гера"
+    }
+  },
+  "team2": {
+    "name": "Resonance Team",
+    "players": {
+      "76561198890115537": "Fr1k",
+      "76561199164263122": "Pr1ce",
+      "76561199028259631": "Zharkiy",
+      "76561199139038796": "+w Wo0dy",
+      "76561199756734019": "Савило Захар"
+    }
+  },
+  "num_maps": 3,
+  "maplist": ["de_anubis", "de_nuke", "de_overpass"],
+  "map_sides": ["team2_ct", "team1_ct", "knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 1,
+  "cvars": {
+    "hostname": "Resonance Team vs PumpkinWarriors",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}

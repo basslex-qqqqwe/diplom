@@ -1,0 +1,44 @@
+{
+  "team1": {
+    "name": "lobster team",
+    "players": {
+      "76561199303689407": "Мавринский",
+      "76561199139911193": "Солодов",
+      "76561198786565508": "Щучкина",
+      "76561199279282786": "Бондаренко",
+      "76561199036968893": "Асауляк",
+      "76561199875734090": "Орехов"
+    }
+  },
+  "team2": {
+    "name": "FB team",
+    "players": {
+      "76561199033136154": "Кривоносов",
+      "76561199066937741": "Мишин",
+      "76561199622032320": "Минец",
+      "76561199171453300": "Федотовских",
+      "76561199471563325": "Белов"
+    }
+  },
+  "num_maps": 1,
+  "maplist": ["de_dust2"],
+  "map_sides": ["knife"],
+  "spectators": {
+    "players": {
+      "76561199584230802": "observer",
+      "76561199164662617": "observer2"
+    }
+  },
+  "clinch_series": true,
+  "players_per_team": 5,
+  "cvars": {
+    "hostname": "sv2k vs FB team #1",
+    "mp_friendlyfire": "1",
+    "mp_team_timeout_max": "3",
+    "mp_team_timeout_time": "60",
+    "mp_win_panel_display_time": "5",
+    "mp_overtime_enable": "1",
+    "mp_overtime_maxrounds": "6",
+    "mp_overtime_startmoney": "10000"
+  }
+}
